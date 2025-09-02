@@ -1,0 +1,77 @@
+{
+    "timestamp": "2025-08-07 16:14:28",
+    "prices": [
+        {
+            "region": "Delhi",
+            "commodity": "Gold",
+            "official_price": 5971.95,
+            "black_market_price": 5771.34
+        },
+        {
+            "region": "Delhi",
+            "commodity": "USD",
+            "official_price": 82.19,
+            "black_market_price": 80.3
+        },
+        {
+            "region": "Delhi",
+            "commodity": "Oil",
+            "official_price": 85.56,
+            "black_market_price": 88.96
+        },
+        {
+            "region": "Karachi",
+            "commodity": "Gold",
+            "official_price": 5942.56,
+            "black_market_price": 5741.2
+        },
+        {
+            "region": "Karachi",
+            "commodity": "USD",
+            "official_price": 83.39,
+            "black_market_price": 83.51
+        },
+        {
+            "region": "Karachi",
+            "commodity": "Oil",
+            "official_price": 84.38,
+            "black_market_price": 81.05
+        },
+        {
+            "region": "Dubai",
+            "commodity": "Gold",
+            "official_price": 6011.35,
+            "black_market_price": 5838.9
+        },
+        {
+            "region": "Dubai",
+            "commodity": "USD",
+            "official_price": 82.94,
+            "black_market_price": 83.78
+        },
+        {
+            "region": "Dubai",
+            "commodity": "Oil",
+            "official_price": 85.59,
+            "black_market_price": 89.99
+        },
+        {
+            "region": "Istanbul",
+            "commodity": "Gold",
+            "official_price": 5962.47,
+            "black_market_price": 5857.43
+        },
+        {
+            "region": "Istanbul",
+            "commodity": "USD",
+            "official_price": 83.78,
+            "black_market_price": 85.17
+        },
+        {
+            "region": "Istanbul",
+            "commodity": "Oil",
+            "official_price": 84.91,
+            "black_market_price": 89.1
+        }
+    ]
+}

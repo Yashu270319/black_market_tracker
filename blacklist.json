@@ -1,0 +1,30 @@
+[
+    {
+        "region": "Delhi",
+        "commodity": "Gold",
+        "official_price": 5961.39,
+        "black_market_price": 6255.12,
+        "spread_%": 4.93
+    },
+    {
+        "region": "Delhi",
+        "commodity": "USD",
+        "official_price": 82.86,
+        "black_market_price": 88.67,
+        "spread_%": 7.01
+    },
+    {
+        "region": "Dubai",
+        "commodity": "USD",
+        "official_price": 82.8,
+        "black_market_price": 86.82,
+        "spread_%": 4.86
+    },
+    {
+        "region": "Istanbul",
+        "commodity": "Gold",
+        "official_price": 6019.6,
+        "black_market_price": 6229.45,
+        "spread_%": 3.49
+    }
+]
